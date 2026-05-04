@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seek2Learn</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header>
+<div class="logo">
+  <img src="images/logo.jpg" alt="logo">
+  <span>Seek2Learn</span>
+</div>
+
+<nav>
+<a onclick="showHome()">Home</a>
+<a onclick="showLogin()">Login</a>
+<a onclick="showSignup()">Signup</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<div id="home">
+<section class="hero">
+<h1>Unlock Your Future with Smart Learning</h1>
+<p>Explore courses, build skills, and grow your career</p>
+<button class="btn" onclick="showSignup()">Get Started</button>
+</section>
+
+<section class="section">
+<h2>Features</h2>
+<div class="cards">
+<div class="card">📘 Courses</div>
+<div class="card">🎯 Skills</div>
+<div class="card">📊 Tracking</div>
+<div class="card">👨‍🏫 Mentors</div>
+</div>
+</section>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="form">
+<div class="form-box">
+<h2>Login</h2>
+
+<div class="input-group">
+<label>Email</label>
+<input id="lemail" type="email">
+</div>
+
+<div class="input-group">
+<label>Password</label>
+<input id="lpassword" type="password">
+</div>
+
+<button class="btn" onclick="login()">Login</button>
+<p onclick="showSignup()" class="link">Signup</p>
+</div>
+</div>
+
+<!-- SIGNUP -->
+<div id="signup" class="form">
+<div class="form-box">
+<h2>Signup</h2>
+
+<div class="input-group">
+<label>Name</label>
+<input id="name">
+</div>
+
+<div class="input-group">
+<label>Email</label>
+<input id="email">
+</div>
+
+<div class="input-group">
+<label>Password</label>
+<input id="password" type="password">
+</div>
+
+<button class="btn" onclick="signup()">Signup</button>
+<p onclick="showLogin()" class="link">Login</p>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Seek2Learn</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
